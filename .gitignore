@@ -1,0 +1,7 @@
+# Private keys — never commit
+*.pem
+
+# Local overrides
+config.local.sh
+
+.DS_Store

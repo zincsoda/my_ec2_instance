@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Copy this file to config.local.sh and adjust values.
+# config.local.sh is gitignored.
+
+# KEY_NAME="MyProjectKeyPair"
+# SG_NAME="MyProjectSecurityGroup"
+# INSTANCE_TYPE="t3.small"
